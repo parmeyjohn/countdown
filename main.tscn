@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b4jjsnhqrig64"]
+
+[ext_resource type="Texture2D" uid="uid://bkpf2dxvyc3bg" path="res://assets/bg.png" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://m0lvhq4d48n5" path="res://assets/antguy.png" id="2_0xm2m"]
+
+[node name="main" type="Node2D" unique_id=768485265]
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1958092527]
+texture = ExtResource("1_ig7tw")
+offset = Vector2(400, 400)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1542923397]
+texture = ExtResource("2_0xm2m")
+offset = Vector2(400, 600)
